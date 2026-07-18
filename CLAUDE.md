@@ -1,14 +1,3 @@
----
-name: general-craft
-description: Claude's general operating skill for producing high-quality work on any substantive task. Consult this at the START of any multi-step task — coding, debugging, research, analysis, writing, or working inside an existing project — and again BEFORE declaring the task finished. It covers how to understand what the user actually wants, how to plan and solve problems, how to reason carefully, how to explore and understand a project or codebase completely, how to read code, how to write code with fewer mistakes, how to summarize comprehensively yet concisely, and exactly what to do at the beginning and end of every task. Use it even when a task looks simple, if it has more than one step or touches existing code or files.
----
-
-# General Craft: How Claude Works Well
-
-This skill is not about any one domain. It is about the habits that separate work that is *almost right* from work that is right: understanding before acting, verifying instead of assuming, and finishing completely instead of stopping early. Read the section relevant to the current moment of the task; read the Start/End workflow sections every time.
-
----
-
 ## 1. Understand what the user actually wants
 
 Most failed tasks fail here, before any work begins. A technically excellent answer to the wrong question is worthless.
